@@ -39,6 +39,7 @@ jobs:
 
       - name: Install build dependencies from debian/control
         run: |
+          apt update
           mk-build-deps -i -r -t 'apt-get -y --no-install-recommends' debian/control
 
       - name: Build Debian package
