@@ -44,7 +44,7 @@ jobs:
 
       - name: Build Debian package
         run: |
-          dpkg-buildpackage -us -uc -b
+          dpkg-buildpackage -us -uc -J$(nproc) -b
 
       - name: Collect .deb artifacts
         run: |
